@@ -1,7 +1,6 @@
 # RIA — Creative Portfolio
 
 *MAKE IT SEEN.*
-https://username.github.io/ria-portfolio/
 
 An independent creative space by Ria Ji.
 
